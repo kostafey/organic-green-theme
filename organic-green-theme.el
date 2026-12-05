@@ -463,6 +463,20 @@
    ;; Dired+
    `(diredp-compressed-file-suffix ((t (:foreground ,organic-orange))))
 
+   ;; imenu-list, in the colors of the Org levels
+   `(imenu-list-entry-face-0 ((t (:foreground ,organic-purple))))
+   `(imenu-list-entry-face-1 ((t (:foreground ,organic-blue))))
+   `(imenu-list-entry-face-2 ((t (:foreground ,organic-teal))))
+   `(imenu-list-entry-face-3 ((t (:foreground ,organic-green))))
+   `(imenu-list-entry-subalist-face-0
+     ((t (:inherit imenu-list-entry-face-0 :weight normal :underline nil))))
+   `(imenu-list-entry-subalist-face-1
+     ((t (:inherit imenu-list-entry-face-1 :weight normal :underline nil))))
+   `(imenu-list-entry-subalist-face-2
+     ((t (:inherit imenu-list-entry-face-2 :weight normal :underline nil))))
+   `(imenu-list-entry-subalist-face-3
+     ((t (:inherit imenu-list-entry-face-3 :weight normal :underline nil))))
+
    ;;Highlight pair parentheses
    `(show-paren-match ((t (:background ,organic-highlight-yellow))))
    `(show-paren-mismatch ((t (:background ,organic-marker-red))))
