@@ -412,7 +412,6 @@
    '(eglot-semantic-event ((t (:inherit font-lock-type-face))))
 
    ;; Misc
-   `(nxml-element-local-name ((t (:foreground ,organic-blue))) t)
    `(yas-field-highlight-face ((t (:background ,organic-highlight-blue))))
    `(idle-highlight ((t (:background ,organic-highlight-green))) t)
    `(comint-highlight-prompt ((t (:foreground ,organic-blue))) t)
@@ -446,6 +445,19 @@
    `(web-mode-css-selector-face ((t (:foreground ,organic-teal))) t)
    `(web-mode-function-call-face ((t (:foreground ,organic-fg))) t)
    `(web-mode-function-name-face ((t :inherit font-lock-function-name-face)))
+
+   ;; Nxml, in the colors of Web-Mode
+   `(nxml-element-local-name ((t (:foreground ,organic-black))) t)
+   `(nxml-tag-delimiter ((t (:foreground ,organic-black))) t)
+   `(nxml-attribute-local-name ((t (:foreground ,organic-blue))) t)
+   `(nxml-processing-instruction-delimiter ((t (:foreground ,organic-blue))) t)
+   `(nxml-processing-instruction-target ((t (:foreground ,organic-blue))) t)
+   `(nxml-processing-instruction-content ((t (:foreground ,organic-blue))) t)
+   `(nxml-markup-declaration-delimiter ((t (:foreground ,organic-blue))) t)
+   `(nxml-prolog-keyword ((t (:foreground ,organic-blue))) t)
+   `(nxml-prolog-literal-delimiter ((t (:foreground ,organic-blue))) t)
+   `(nxml-prolog-literal-content ((t (:foreground ,organic-blue))) t)
+   `(nxml-ref ((t (:slant italic))) t)
 
    ;; Written as `,'' so `package-lint' doesn't mistake this face for the
    ;; like-named function that was removed in Emacs 25.1.
