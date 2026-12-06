@@ -440,6 +440,7 @@
    `(web-mode-current-element-highlight-face ((t (:background ,organic-highlight-green))))
    `(web-mode-html-tag-face ((t (:foreground ,organic-black))) t)
    `(web-mode-html-attr-name-face ((t (:foreground ,organic-blue))) t)
+   `(web-mode-html-attr-equal-face ((t (:foreground ,organic-fg))) t)
    `(web-mode-doctype-face ((t (:foreground ,organic-blue))) t)
    `(web-mode-comment-face ((t (:foreground ,organic-gray)) t))
    `(web-mode-css-selector-face ((t (:foreground ,organic-teal))) t)
