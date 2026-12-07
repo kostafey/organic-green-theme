@@ -460,6 +460,10 @@
    `(nxml-prolog-literal-content ((t (:foreground ,organic-blue))) t)
    `(nxml-ref ((t (:slant italic))) t)
 
+   ;; JSX tags of tsx-ts-mode, in the colors of Web-Mode too
+   `(typescript-ts-jsx-tag-face ((t (:foreground ,organic-black))) t)
+   `(typescript-ts-jsx-attribute-face ((t (:foreground ,organic-blue))) t)
+
    ;; Written as `,'' so `package-lint' doesn't mistake this face for the
    ;; like-named function that was removed in Emacs 25.1.
    `(,'eldoc-highlight-function-argument
