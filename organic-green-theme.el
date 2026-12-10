@@ -275,6 +275,7 @@
    `(markdown-italic-face ((t (:foreground ,organic-yellow))))
    `(markdown-bold-face ((t (:foreground ,organic-orange))))
    `(markdown-table-face ((t (:foreground ,organic-fg))))
+   `(markdown-metadata-key-face ((t (:foreground ,organic-blue))))
 
    ;; Rst
    '(rst-definition ((t (:inherit font-lock-constant-face))) t)
